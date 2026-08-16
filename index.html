@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mondrian Project</title>
+  <style>
+    /* 
+    Write your CSS here 
+    Gap Colour: #000
+    White: #F0F1EC
+    Red: #E72F24
+    Black: #232629
+    Blue: #004592
+    Yellow: #F9D01E
+
+    For dimensions, see dimensions.png image.
+    HINT: Remember you can't change the properties of grid lines.
+    But grid lines are transparent!
+    */
+
+    body{
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content: center;
+    }
+    #mainDiv{
+      display:grid;
+      grid-template: 414px 130px 156px 21px / 320px 198px 153px 50px;
+      gap:9px;
+      background-color: #000;
+      width: 748px;
+      height:748px;
+    }
+    div div{
+       background-color: black;
+    }
+    #sq11{
+      background-color: #E72F24;
+    }
+
+    #sq12{
+      grid-column: span 3;
+      background-color: #F0F1EC;
+    }
+
+    #sq21{
+      grid-row: span 2;
+      background-color: #F0F1EC;
+    }
+
+    #sq22{
+      grid-area: 2 / 2 / 4 / 4;
+      background-color: #F0F1EC;
+    }
+
+    #sq23{
+      background-color: #004592;
+    }
+
+    #sq24{
+      grid-area: 3 / 4 / -1 / -1;
+      background-color: #F0F1EC;
+      border-top:10px solid black;
+    }
+    #sq31{
+      background-color: #F0F1EC;
+    }
+    #sq32{
+      background-color: #F9D01E;
+    }
+    #sq33{
+      background-color: #232629;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Write your HTML here -->
+
+  <div id = "mainDiv">
+    <div id = "sq11"></div>
+    <div id = "sq12"></div>
+    <div id = "sq21"></div>
+    <div id = "sq22"></div>
+    <div id ="sq23"></div>
+    <div id ="sq24"></div>
+    <div id ="sq31"></div>
+    <div id ="sq32"></div>
+    <div id ="sq33"></div>  
+  </div>
+</body>
+
+</html>
